@@ -1,0 +1,76 @@
+TransactionID,Date,CustomerID,Product,Category,UnitPrice,Quantity,Total,StoreLocation,PaymentMethod
+T0001,2025-04-11,C854,iPhone 13,Smartphone,1269.32,4,5077.28,Surabaya,Credit Card
+T0002,2025-04-04,C722,MacBook Pro,Laptop,1131.89,2,2263.78,Bandung,Cash
+T0003,2025-01-18,C200,Dell XPS 13,Laptop,1574.77,2,3149.54,Surabaya,Cash
+T0004,2025-05-23,C626,iPad Air,Tablet,1689.09,5,8445.45,Medan,Credit Card
+T0005,2025-05-12,C689,Dell XPS 13,Laptop,1531.01,1,1531.01,Bandung,Credit Card
+T0006,2025-06-10,C100,iPad Air,Tablet,1337.46,3,4012.38,Medan,Cash
+T0007,2025-07-19,C195,Sony Headphones,Accessory,284.57,4,1138.28,Medan,eWallet
+T0008,2025-01-10,C723,iPad Air,Tablet,899.74,5,4498.7,Bandung,Credit Card
+T0009,2025-03-07,C157,Anker Charger,Accessory,1720.96,5,8604.8,Bandung,Cash
+T0010,2025-02-06,C550,Samsung Galaxy S21,Smartphone,991.42,4,3965.68,Bandung,eWallet
+T0011,2025-01-22,C945,Sony Headphones,Accessory,1863.55,5,9317.75,Surabaya,Credit Card
+T0012,2025-04-10,C838,Apple Watch,Smartwatch,353.57,3,1060.71,Medan,Credit Card
+T0013,2025-06-22,C591,MacBook Pro,Laptop,1778.85,5,8894.25,Surabaya,Credit Card
+T0014,2025-04-24,C948,Logitech Mouse,Accessory,1726.59,3,5179.77,Medan,eWallet
+T0015,2025-07-30,C513,Logitech Mouse,Accessory,623.8,3,1871.4,Jakarta,eWallet
+T0016,2025-04-25,C719,Logitech Mouse,Accessory,866.77,1,866.77,Surabaya,Credit Card
+T0017,2025-02-05,C965,Sony Headphones,Accessory,1834.01,3,5502.03,Medan,Cash
+T0018,2025-04-02,C621,iPhone 13,Smartphone,963.92,3,2891.76,Surabaya,eWallet
+T0019,2025-01-25,C796,Sony Headphones,Accessory,478.39,1,478.39,Medan,Credit Card
+T0020,2025-01-09,C650,Dell XPS 13,Laptop,734.83,5,3674.15,Jakarta,eWallet
+T0021,2025-04-13,C306,iPhone 13,Smartphone,1089.94,1,1089.94,Bandung,eWallet
+T0022,2025-07-03,C563,Apple Watch,Smartwatch,1092.19,5,5460.95,Bandung,Credit Card
+T0023,2025-04-25,C509,Apple Watch,Smartwatch,1219.25,3,3657.75,Medan,eWallet
+T0024,2025-07-02,C166,Samsung Galaxy S21,Smartphone,421.87,4,1687.48,Medan,eWallet
+T0025,2025-02-01,C174,iPad Air,Tablet,899.91,3,2699.73,Bandung,Credit Card
+T0026,2025-07-13,C205,Samsung Galaxy S21,Smartphone,1691.81,5,8459.05,Bandung,eWallet
+T0027,2025-05-02,C682,iPad Air,Tablet,1010.29,2,2020.58,Jakarta,Credit Card
+T0028,2025-03-17,C807,Anker Charger,Accessory,1435.63,4,5742.52,Medan,Cash
+T0029,2025-06-14,C725,Dell XPS 13,Laptop,1986.35,4,7945.4,Bandung,Cash
+T0030,2025-03-06,C851,Apple Watch,Smartwatch,1052.38,1,1052.38,Medan,eWallet
+T0031,2025-03-27,C622,Sony Headphones,Accessory,193.74,1,193.74,Jakarta,Cash
+T0032,2025-06-25,C779,iPad Air,Tablet,888.5,2,1777.0,Surabaya,Cash
+T0033,2025-03-14,C634,Dell XPS 13,Laptop,222.12,2,444.24,Jakarta,Credit Card
+T0034,2025-01-23,C327,Logitech Mouse,Accessory,1252.75,2,2505.5,Jakarta,Credit Card
+T0035,2025-01-07,C323,Kindle Paperwhite,Tablet,436.46,3,1309.38,Surabaya,Cash
+T0036,2025-01-01,C973,MacBook Pro,Laptop,1719.45,1,1719.45,Surabaya,eWallet
+T0037,2025-04-15,C832,Samsung Galaxy S21,Smartphone,1393.71,1,1393.71,Surabaya,Credit Card
+T0038,2025-06-24,C149,Sony Headphones,Accessory,861.97,5,4309.85,Surabaya,eWallet
+T0039,2025-05-15,C236,MacBook Pro,Laptop,1660.24,3,4980.72,Surabaya,Cash
+T0040,2025-01-26,C823,Kindle Paperwhite,Tablet,1880.98,5,9404.9,Surabaya,eWallet
+T0041,2025-05-22,C641,Samsung Galaxy S21,Smartphone,1129.71,4,4518.84,Medan,Cash
+T0042,2025-07-17,C658,Logitech Mouse,Accessory,637.17,2,1274.34,Bandung,eWallet
+T0043,2025-01-14,C286,Dell XPS 13,Laptop,685.49,4,2741.96,Jakarta,Credit Card
+T0044,2025-07-23,C210,Sony Headphones,Accessory,1576.32,4,6305.28,Bandung,Cash
+T0045,2025-01-28,C360,Kindle Paperwhite,Tablet,213.7,3,641.1,Bandung,Cash
+T0046,2025-01-01,C815,Samsung Galaxy S21,Smartphone,1196.17,1,1196.17,Medan,eWallet
+T0047,2025-05-18,C911,Logitech Mouse,Accessory,341.22,3,1023.66,Medan,eWallet
+T0048,2025-01-10,C569,Logitech Mouse,Accessory,470.6,5,2353.0,Surabaya,Cash
+T0049,2025-05-18,C100,iPad Air,Tablet,1356.73,4,5426.92,Surabaya,eWallet
+T0050,2025-04-08,C110,MacBook Pro,Laptop,609.28,2,1218.56,Jakarta,Cash
+T0051,2025-04-10,C385,Logitech Mouse,Accessory,525.8,4,2103.2,Medan,Cash
+T0052,2025-03-31,C717,Samsung Galaxy S21,Smartphone,1600.02,4,6400.08,Surabaya,Credit Card
+T0053,2025-03-30,C270,Anker Charger,Accessory,1392.59,1,1392.59,Bandung,Credit Card
+T0054,2025-01-02,C149,iPad Air,Tablet,1276.67,3,3830.01,Jakarta,Credit Card
+T0055,2025-06-29,C415,Samsung Galaxy S21,Smartphone,834.02,5,4170.1,Medan,Credit Card
+T0056,2025-02-27,C535,Samsung Galaxy S21,Smartphone,689.36,1,689.36,Surabaya,Cash
+T0057,2025-06-07,C551,Sony Headphones,Accessory,1591.14,5,7955.7,Jakarta,eWallet
+T0058,2025-05-15,C877,iPad Air,Tablet,98.03,2,196.06,Medan,eWallet
+T0059,2025-03-22,C476,iPad Air,Tablet,1323.94,3,3971.82,Surabaya,Cash
+T0060,2025-03-19,C478,MacBook Pro,Laptop,1514.86,4,6059.44,Jakarta,Cash
+T0061,2025-07-06,C707,Kindle Paperwhite,Tablet,1867.92,2,3735.84,Jakarta,eWallet
+T0062,2025-06-12,C818,Sony Headphones,Accessory,914.64,2,1829.28,Medan,Cash
+T0063,2025-05-08,C628,Sony Headphones,Accessory,1963.93,3,5891.79,Medan,Cash
+T0064,2025-02-20,C962,Apple Watch,Smartwatch,1533.09,2,3066.18,Bandung,Cash
+T0065,2025-07-14,C436,iPhone 13,Smartphone,298.59,4,1194.36,Medan,Credit Card
+T0066,2025-04-08,C427,Kindle Paperwhite,Tablet,236.67,5,1183.35,Jakarta,eWallet
+T0067,2025-03-05,C539,Sony Headphones,Accessory,1565.06,4,6260.24,Surabaya,Cash
+T0068,2025-04-19,C662,Sony Headphones,Accessory,1036.6,5,5183.0,Jakarta,Cash
+T0069,2025-02-15,C468,Sony Headphones,Accessory,399.86,2,799.72,Jakarta,Credit Card
+T0070,2025-02-16,C736,iPhone 13,Smartphone,1021.78,5,5108.9,Medan,Cash
+T0071,2025-07-02,C382,Kindle Paperwhite,Tablet,1009.99,1,1009.99,Medan,eWallet
+T0072,2025-01-16,C972,Samsung Galaxy S21,Smartphone,1209.15,2,2418.3,Surabaya,eWallet
+T0073,2025-02-05,C801,MacBook Pro,Laptop,1107.92,5,5539.6,Medan,eWallet
+T0074,2025-03-28,C605,Samsung Galaxy S21,Smartphone,670.7,3,2012.1,Bandung,eWallet
+T0075,2025-02-17,C384,Kindle Paperwhite,Tablet,664.61,3,1993.83,Jakarta,Cash
